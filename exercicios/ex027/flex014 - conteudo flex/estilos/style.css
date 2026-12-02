@@ -56,11 +56,15 @@ main{
 
       div.media{
         padding: 10px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
   
-        iframe{
-          display: block;
+        video{
+          flex: 1 1 200px;
+          align-self: center;
         }
-        align-self: center;
       }
     }
   }
