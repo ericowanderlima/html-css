@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header{
+  h1{
+    text-align: center;
+  }
+}
+
+main{
+
+  div#container{
+    background-color: rgb(80, 93, 117);
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-flow: column wrap;
+    padding: 10px;
+    
+    article.media-text{
+      display: flex;
+      justify-content:center;
+      align-items: center;
+      flex-flow: row wrap-reverse;
+      width: 100%;
+      margin-bottom: 20px;
+
+      img{
+        display: inline-block;
+        margin: auto;
+        width: 400px;
+        max-height: 400px;
+        flex: 0 1 auto;
+        border-radius: 10px;
+      }
+
+      p{
+        margin: 0px 10px;
+        flex: 1 1 auto;
+        width: 50%;
+      }
+
+    }
+
+    h2{
+      text-align: center;
+    }
+
+    article.text-media{
+      display: flex;
+      justify-content:center;
+      align-items: center;
+      flex-flow: row wrap;
+      margin-top: 20px;
+
+      div#video{
+        width: 400px;
+        flex: 0 1 auto;
+        border-radius: 10px;
+        overflow: hidden; /* O que transbordar vai desaparecer */
+        margin: 10px auto;
+
+        video{
+          display: block;
+          width: 100%;
+        }
+
+      }
+
+      p{
+        margin: 0px 10px;
+        width: 50%;
+        flex: 1 1 auto;
+      }
+       
+    }
+
+  }
+  p{
+    text-align: justify;
+    text-indent: 30px;
+  }
+
+
+  section.normal{
+    p{
+      margin: 20px 0px;
+      padding: 5px;
+    }
+  }
+}
