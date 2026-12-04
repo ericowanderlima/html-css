@@ -34,9 +34,7 @@ main{
 
       img{
         display: inline-block;
-        margin: auto;
-        width: 400px;
-        max-height: 400px;
+        margin: auto; 
         flex: 0 1 auto;
         border-radius: 10px;
       }
@@ -61,7 +59,7 @@ main{
       margin-top: 20px;
 
       div#video{
-        width: 400px;
+        max-width: 400px;
         flex: 0 1 auto;
         border-radius: 10px;
         overflow: hidden; /* O que transbordar vai desaparecer */
